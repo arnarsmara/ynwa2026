@@ -1,12 +1,12 @@
 {
-  "updated": "01.12.2026 04:17:50",
-  "updated_ts": 1796098670,
+  "updated": "02.12.2026 12:01:19",
+  "updated_ts": 1796212879,
   "indices": [
     {
       "sym": "^GSPC",
       "name": "S&P 500",
-      "price": 7344.73,
-      "chgPct": 0.65,
+      "price": 7404.2,
+      "chgPct": 0.9,
       "up": true,
       "ok": true,
       "sector": "Index",
@@ -21,10 +21,6 @@
       "beta": null,
       "desc": "",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 7599.96
-        },
         {
           "d": "2026-06-02",
           "c": 7609.78
@@ -528,14 +524,18 @@
         {
           "d": "2026-11-30",
           "c": 7344.73
+        },
+        {
+          "d": "2026-12-01",
+          "c": 7404.2
         }
       ]
     },
     {
       "sym": "^IXIC",
       "name": "Nasdaq",
-      "price": 24479.21,
-      "chgPct": 1.45,
+      "price": 24800.05,
+      "chgPct": 1.38,
       "up": true,
       "ok": true,
       "sector": "Index",
@@ -550,10 +550,6 @@
       "beta": null,
       "desc": "",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 27086.81
-        },
         {
           "d": "2026-06-02",
           "c": 27093.9
@@ -1057,14 +1053,18 @@
         {
           "d": "2026-11-30",
           "c": 24479.21
+        },
+        {
+          "d": "2026-12-01",
+          "c": 24800.05
         }
       ]
     },
     {
       "sym": "^DJI",
       "name": "Dow Jones",
-      "price": 50823.73,
-      "chgPct": 0.1,
+      "price": 50935.33,
+      "chgPct": 0.27,
       "up": true,
       "ok": true,
       "sector": "Index",
@@ -1079,10 +1079,6 @@
       "beta": null,
       "desc": "",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 51078.88
-        },
         {
           "d": "2026-06-02",
           "c": 51307.79
@@ -1586,15 +1582,19 @@
         {
           "d": "2026-11-30",
           "c": 50823.73
+        },
+        {
+          "d": "2026-12-01",
+          "c": 50935.33
         }
       ]
     },
     {
       "sym": "^FTSE",
       "name": "FTSE 100",
-      "price": 10695.2,
-      "chgPct": -0.06,
-      "up": false,
+      "price": 10850.13,
+      "chgPct": 0.51,
+      "up": true,
       "ok": true,
       "sector": "Index",
       "market": "idx",
@@ -1608,10 +1608,6 @@
       "beta": null,
       "desc": "",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 10339.0
-        },
         {
           "d": "2026-06-02",
           "c": 10373.5
@@ -2127,15 +2123,23 @@
         {
           "d": "2026-11-30",
           "c": 10695.2
+        },
+        {
+          "d": "2026-12-01",
+          "c": 10785.4
+        },
+        {
+          "d": "2026-12-02",
+          "c": 10850.13
         }
       ]
     },
     {
       "sym": "^VIX",
       "name": "VIX",
-      "price": 21.96,
-      "chgPct": -7.77,
-      "up": false,
+      "price": 19.55,
+      "chgPct": 1.56,
+      "up": true,
       "ok": true,
       "sector": "Index",
       "market": "idx",
@@ -2149,10 +2153,6 @@
       "beta": null,
       "desc": "",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 16.05
-        },
         {
           "d": "2026-06-02",
           "c": 15.77
@@ -2664,6 +2664,14 @@
         {
           "d": "2026-11-30",
           "c": 21.96
+        },
+        {
+          "d": "2026-12-01",
+          "c": 19.26
+        },
+        {
+          "d": "2026-12-02",
+          "c": 19.55
         }
       ]
     }
@@ -2674,23 +2682,19 @@
       "name": "Apple Inc.",
       "sector": "Tech",
       "market": "us",
-      "price": 354.0,
-      "chgPct": -1.47,
+      "price": 351.19,
+      "chgPct": -0.12,
       "up": false,
       "hi52": 360.83,
       "lo52": 243.42,
-      "mktcapB": 5144.4,
-      "pe": 39.1,
-      "volume": 61179184,
-      "avgVol": 44119356,
+      "mktcapB": 5103.6,
+      "pe": 39.4,
+      "volume": 38431177,
+      "avgVol": 44095300,
       "dividend": 31.0,
       "beta": 1.09,
       "desc": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch,",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 305.81
-        },
         {
           "d": "2026-06-02",
           "c": 314.69
@@ -3194,6 +3198,10 @@
         {
           "d": "2026-11-30",
           "c": 354.0
+        },
+        {
+          "d": "2026-12-01",
+          "c": 351.19
         }
       ],
       "ok": true
@@ -3203,23 +3211,19 @@
       "name": "Microsoft Corp.",
       "sector": "Tech",
       "market": "us",
-      "price": 487.2,
-      "chgPct": -1.77,
+      "price": 475.46,
+      "chgPct": -0.15,
       "up": false,
       "hi52": 559.15,
       "lo52": 349.2,
-      "mktcapB": 3618.0,
-      "pe": 25.4,
-      "volume": 39885762,
-      "avgVol": 24127425,
-      "dividend": 80.0,
+      "mktcapB": 3530.9,
+      "pe": 24.8,
+      "volume": 34207075,
+      "avgVol": 24431829,
+      "dividend": 82.0,
       "beta": 1.04,
       "desc": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tool",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 458.77
-        },
         {
           "d": "2026-06-02",
           "c": 439.63
@@ -3723,6 +3727,10 @@
         {
           "d": "2026-11-30",
           "c": 487.2
+        },
+        {
+          "d": "2026-12-01",
+          "c": 475.46
         }
       ],
       "ok": true
@@ -3732,23 +3740,19 @@
       "name": "NVIDIA Corp.",
       "sector": "Tech",
       "market": "us",
-      "price": 152.55,
-      "chgPct": 1.84,
-      "up": true,
+      "price": 156.67,
+      "chgPct": -0.05,
+      "up": false,
       "hi52": 243.37,
       "lo52": 124.5,
-      "mktcapB": 3683.6,
-      "pe": 16.3,
-      "volume": 279804220,
-      "avgVol": 187309162,
-      "dividend": 66.0,
+      "mktcapB": 3783.1,
+      "pe": 16.4,
+      "volume": 232233063,
+      "avgVol": 190794062,
+      "dividend": 64.0,
       "beta": 2.25,
       "desc": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and n",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 223.85
-        },
         {
           "d": "2026-06-02",
           "c": 222.31
@@ -4252,6 +4256,10 @@
         {
           "d": "2026-11-30",
           "c": 152.55
+        },
+        {
+          "d": "2026-12-01",
+          "c": 156.67
         }
       ],
       "ok": true
@@ -4261,23 +4269,19 @@
       "name": "Tesla Inc.",
       "sector": "Tech",
       "market": "us",
-      "price": 413.73,
-      "chgPct": 3.73,
+      "price": 424.46,
+      "chgPct": 0.32,
       "up": true,
       "hi52": 498.83,
       "lo52": 297.38,
-      "mktcapB": 1635.4,
-      "pe": 454.6,
-      "volume": 45642813,
-      "avgVol": 37561067,
+      "mktcapB": 1677.8,
+      "pe": 466.4,
+      "volume": 34990000,
+      "avgVol": 37211382,
       "dividend": null,
       "beta": 1.74,
       "desc": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as ",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 415.88
-        },
         {
           "d": "2026-06-02",
           "c": 423.74
@@ -4781,6 +4785,10 @@
         {
           "d": "2026-11-30",
           "c": 413.73
+        },
+        {
+          "d": "2026-12-01",
+          "c": 424.46
         }
       ],
       "ok": true
@@ -4790,23 +4798,19 @@
       "name": "Alphabet Inc.",
       "sector": "Tech",
       "market": "us",
-      "price": 295.16,
-      "chgPct": 6.96,
+      "price": 299.98,
+      "chgPct": 0.75,
       "up": true,
       "hi52": 408.61,
       "lo52": 262.73,
-      "mktcapB": 3628.7,
-      "pe": 15.4,
-      "volume": 69049943,
-      "avgVol": 32886575,
-      "dividend": 32.0,
+      "mktcapB": 3687.9,
+      "pe": 15.6,
+      "volume": 41793715,
+      "avgVol": 33342138,
+      "dividend": 29.0,
       "beta": 1.23,
       "desc": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ad",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 375.9
-        },
         {
           "d": "2026-06-02",
           "c": 361.4
@@ -5310,6 +5314,10 @@
         {
           "d": "2026-11-30",
           "c": 295.16
+        },
+        {
+          "d": "2026-12-01",
+          "c": 299.98
         }
       ],
       "ok": true
@@ -5319,23 +5327,19 @@
       "name": "Amazon.com Inc.",
       "sector": "Tech",
       "market": "us",
-      "price": 258.74,
-      "chgPct": 1.45,
-      "up": true,
+      "price": 262.48,
+      "chgPct": -0.25,
+      "up": false,
       "hi52": 287.2,
       "lo52": 196.0,
-      "mktcapB": 2797.8,
-      "pe": 20.9,
-      "volume": 45178723,
-      "avgVol": 41498143,
+      "mktcapB": 2838.2,
+      "pe": 21.2,
+      "volume": 56612768,
+      "avgVol": 42109022,
       "dividend": null,
       "beta": 1.5,
       "desc": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufact",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 261.26
-        },
         {
           "d": "2026-06-02",
           "c": 256.52
@@ -5839,6 +5843,10 @@
         {
           "d": "2026-11-30",
           "c": 258.74
+        },
+        {
+          "d": "2026-12-01",
+          "c": 262.48
         }
       ],
       "ok": true
@@ -5848,23 +5856,19 @@
       "name": "Meta Platforms",
       "sector": "Tech",
       "market": "us",
-      "price": 633.47,
-      "chgPct": 0.63,
+      "price": 647.97,
+      "chgPct": 0.07,
       "up": true,
       "hi52": 779.82,
       "lo52": 520.26,
-      "mktcapB": 1619.3,
-      "pe": 20.9,
-      "volume": 19237307,
-      "avgVol": 20986763,
-      "dividend": 33.0,
+      "mktcapB": 1656.4,
+      "pe": 22.1,
+      "volume": 14909227,
+      "avgVol": 21140500,
+      "dividend": 32.0,
       "beta": 1.28,
       "desc": "Meta Platforms, Inc. engages in the development of products that enable people to connect and share with friends and family through mobile devices, personal computers, virtual reality (VR) headsets, and AI glasses in the United States, Canada, Europe, Asia-Pacific, and internationally. It operates t",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 599.44
-        },
         {
           "d": "2026-06-02",
           "c": 596.61
@@ -6368,6 +6372,10 @@
         {
           "d": "2026-11-30",
           "c": 633.47
+        },
+        {
+          "d": "2026-12-01",
+          "c": 647.97
         }
       ],
       "ok": true
@@ -6377,23 +6385,19 @@
       "name": "Netflix Inc.",
       "sector": "Tech",
       "market": "us",
-      "price": 61.58,
-      "chgPct": 1.46,
+      "price": 61.02,
+      "chgPct": 0.03,
       "up": true,
-      "hi52": 109.73,
+      "hi52": 108.95,
       "lo52": 56.56,
-      "mktcapB": 252.9,
-      "pe": 17.3,
-      "volume": 47354821,
-      "avgVol": 38913331,
+      "mktcapB": 250.6,
+      "pe": 17.8,
+      "volume": 32305139,
+      "avgVol": 39496888,
       "dividend": null,
       "beta": 1.61,
       "desc": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected de",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 85.85
-        },
         {
           "d": "2026-06-02",
           "c": 83.33
@@ -6897,6 +6901,10 @@
         {
           "d": "2026-11-30",
           "c": 61.58
+        },
+        {
+          "d": "2026-12-01",
+          "c": 61.02
         }
       ],
       "ok": true
@@ -6906,23 +6914,19 @@
       "name": "JPMorgan Chase",
       "sector": "Finance",
       "market": "us",
-      "price": 322.31,
-      "chgPct": -0.74,
+      "price": 324.11,
+      "chgPct": -0.1,
       "up": false,
       "hi52": 366.5,
       "lo52": 279.1,
-      "mktcapB": 855.9,
-      "pe": 13.3,
-      "volume": 9088615,
-      "avgVol": 7453750,
-      "dividend": 205.0,
+      "mktcapB": 860.7,
+      "pe": 13.5,
+      "volume": 5630469,
+      "avgVol": 7490170,
+      "dividend": 204.0,
       "beta": 1.02,
       "desc": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. It operates in three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 293.78
-        },
         {
           "d": "2026-06-02",
           "c": 298.12
@@ -7426,6 +7430,10 @@
         {
           "d": "2026-11-30",
           "c": 322.31
+        },
+        {
+          "d": "2026-12-01",
+          "c": 324.11
         }
       ],
       "ok": true
@@ -7435,22 +7443,22 @@
       "name": "Goldman Sachs",
       "sector": "Finance",
       "market": "us",
-      "price": 830.53,
-      "chgPct": 2.17,
+      "price": 849.02,
+      "chgPct": 0.06,
       "up": true,
       "hi52": 1153.99,
       "lo52": 772.74,
-      "mktcapB": 239.6,
-      "pe": 11.9,
-      "volume": 2744100,
-      "avgVol": 2285757,
-      "dividend": 246.0,
+      "mktcapB": 244.9,
+      "pe": 12.0,
+      "volume": 2512133,
+      "avgVol": 2313750,
+      "dividend": 236.0,
       "beta": 1.27,
       "desc": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middle East, Africa, and Asia. It operates through three segments: Global Banking & Markets, Asset & Weal",
       "hist": [
         {
           "d": "2026-06-01",
-          "c": 1043.47
+          "c": NaN
         },
         {
           "d": "2026-06-02",
@@ -7955,6 +7963,10 @@
         {
           "d": "2026-11-30",
           "c": 830.53
+        },
+        {
+          "d": "2026-12-01",
+          "c": 849.02
         }
       ],
       "ok": true
@@ -7964,23 +7976,19 @@
       "name": "Visa Inc.",
       "sector": "Finance",
       "market": "us",
-      "price": 428.75,
+      "price": 424.97,
       "chgPct": -0.3,
       "up": false,
       "hi52": 442.23,
       "lo52": 293.89,
-      "mktcapB": 800.0,
-      "pe": 34.8,
-      "volume": 13679202,
-      "avgVol": 6568846,
+      "mktcapB": 792.9,
+      "pe": 34.5,
+      "volume": 6385024,
+      "avgVol": 6590527,
       "dividend": 73.0,
       "beta": 0.79,
       "desc": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions. The company also offers credit, debit, and prepaid card products; tap to p",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 321.58
-        },
         {
           "d": "2026-06-02",
           "c": 316.15
@@ -8484,6 +8492,10 @@
         {
           "d": "2026-11-30",
           "c": 428.75
+        },
+        {
+          "d": "2026-12-01",
+          "c": 424.97
         }
       ],
       "ok": true
@@ -8493,23 +8505,19 @@
       "name": "Bank of America",
       "sector": "Finance",
       "market": "us",
-      "price": 48.64,
-      "chgPct": -1.04,
+      "price": 48.7,
+      "chgPct": -0.16,
       "up": false,
       "hi52": 65.23,
       "lo52": 46.12,
-      "mktcapB": 335.6,
-      "pe": 11.5,
-      "volume": 47222208,
-      "avgVol": 38308206,
+      "mktcapB": 336.0,
+      "pe": 11.6,
+      "volume": 41950016,
+      "avgVol": 38657091,
       "dividend": 263.0,
       "beta": 1.19,
       "desc": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global We",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 50.98
-        },
         {
           "d": "2026-06-02",
           "c": 51.94
@@ -9013,6 +9021,10 @@
         {
           "d": "2026-11-30",
           "c": 48.64
+        },
+        {
+          "d": "2026-12-01",
+          "c": 48.7
         }
       ],
       "ok": true
@@ -9022,23 +9034,19 @@
       "name": "Johnson & Johnson",
       "sector": "Health",
       "market": "us",
-      "price": 270.96,
-      "chgPct": -1.65,
+      "price": 265.81,
+      "chgPct": -0.35,
       "up": false,
       "hi52": 290.25,
       "lo52": 199.91,
-      "mktcapB": 652.3,
-      "pe": 41.6,
-      "volume": 13179279,
-      "avgVol": 7497621,
-      "dividend": 198.0,
+      "mktcapB": 639.9,
+      "pe": 41.1,
+      "volume": 9301989,
+      "avgVol": 7553182,
+      "dividend": 202.0,
       "beta": 0.2,
       "desc": "Johnson & Johnson, together with its subsidiaries, engages in the research and development, manufacture, and sale of a range of products in the healthcare field worldwide. It operates in two segments, Innovative Medicine and MedTech. The Innovative Medicine segment offers products for various therap",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 221.31
-        },
         {
           "d": "2026-06-02",
           "c": 220.7
@@ -9542,6 +9550,10 @@
         {
           "d": "2026-11-30",
           "c": 270.96
+        },
+        {
+          "d": "2026-12-01",
+          "c": 265.81
         }
       ],
       "ok": true
@@ -9551,23 +9563,19 @@
       "name": "Pfizer Inc.",
       "sector": "Health",
       "market": "us",
-      "price": 28.59,
-      "chgPct": -0.0,
-      "up": true,
+      "price": 28.27,
+      "chgPct": -0.35,
+      "up": false,
       "hi52": 31.44,
       "lo52": 23.62,
-      "mktcapB": 163.0,
-      "pe": 40.8,
-      "volume": 39371095,
-      "avgVol": 33335740,
-      "dividend": 603.0,
+      "mktcapB": 161.1,
+      "pe": 40.4,
+      "volume": 33517133,
+      "avgVol": 32893780,
+      "dividend": 608.0,
       "beta": 0.3,
       "desc": "Pfizer Inc. discovers, develops, manufactures, markets, distributes, and sells biopharmaceutical products in the United States and internationally. It operates in three segments: Biopharma, PC1, and Pfizer Ignite. The company offers internal medicine products, including cardiovascular metabolic dise",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 24.83
-        },
         {
           "d": "2026-06-02",
           "c": 24.75
@@ -10071,6 +10079,10 @@
         {
           "d": "2026-11-30",
           "c": 28.59
+        },
+        {
+          "d": "2026-12-01",
+          "c": 28.27
         }
       ],
       "ok": true
@@ -10080,23 +10092,19 @@
       "name": "UnitedHealth",
       "sector": "Health",
       "market": "us",
-      "price": 355.13,
-      "chgPct": 0.92,
-      "up": true,
+      "price": 350.6,
+      "chgPct": -0.1,
+      "up": false,
       "hi52": 461.62,
       "lo52": 255.97,
-      "mktcapB": 318.2,
-      "pe": 19.8,
-      "volume": 7167143,
-      "avgVol": 6175768,
-      "dividend": 261.0,
+      "mktcapB": 314.1,
+      "pe": 20.3,
+      "volume": 6614504,
+      "avgVol": 6276541,
+      "dividend": 265.0,
       "beta": 0.52,
       "desc": "UnitedHealth Group Incorporated operates as a health care company in the United States and internationally. It operates through four segments: Optum Health, Optum Insight, Optum Rx; and UnitedHealthcare. The Optum Health segment provides care delivery, care management, wellness and consumer engageme",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 375.39
-        },
         {
           "d": "2026-06-02",
           "c": 373.47
@@ -10600,6 +10608,10 @@
         {
           "d": "2026-11-30",
           "c": 355.13
+        },
+        {
+          "d": "2026-12-01",
+          "c": 350.6
         }
       ],
       "ok": true
@@ -10609,23 +10621,19 @@
       "name": "Walmart Inc.",
       "sector": "Consumer",
       "market": "us",
-      "price": 130.03,
-      "chgPct": -2.53,
+      "price": 127.35,
+      "chgPct": -0.27,
       "up": false,
       "hi52": 135.16,
       "lo52": 102.15,
-      "mktcapB": 1034.8,
-      "pe": 47.1,
-      "volume": 43992783,
-      "avgVol": 22830140,
-      "dividend": 74.0,
+      "mktcapB": 1010.4,
+      "pe": 48.2,
+      "volume": 27917869,
+      "avgVol": 22703353,
+      "dividend": 78.0,
       "beta": 0.53,
       "desc": "Walmart Inc. engages in the operation of retail and wholesale stores and clubs, ecommerce websites, and mobile applications worldwide. The company operates through three segments: Walmart U.S., Walmart International, and Sam's Club U.S. It operates supercenters, supermarkets, warehouse clubs, cash a",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 114.33
-        },
         {
           "d": "2026-06-02",
           "c": 112.79
@@ -11129,6 +11137,10 @@
         {
           "d": "2026-11-30",
           "c": 130.03
+        },
+        {
+          "d": "2026-12-01",
+          "c": 127.35
         }
       ],
       "ok": true
@@ -11138,526 +11150,526 @@
       "name": "Coca-Cola",
       "sector": "Consumer",
       "market": "us",
-      "price": 95.94,
-      "chgPct": -2.0,
+      "price": 93.98,
+      "chgPct": -0.03,
       "up": false,
       "hi52": 100.56,
       "lo52": 67.27,
-      "mktcapB": 412.7,
-      "pe": 28.3,
-      "volume": 25468133,
-      "avgVol": 17690290,
-      "dividend": 221.0,
+      "mktcapB": 404.3,
+      "pe": 27.7,
+      "volume": 22741777,
+      "avgVol": 17708853,
+      "dividend": 226.0,
       "beta": 0.27,
       "desc": "The Coca-Cola Company, a beverage company, manufactures and sells various nonalcoholic beverages in the United States and internationally. The company provides Trademark Coca-Cola, sparkling soft drinks and flavors; water, sports, coffee, and tea; juice, value-added dairy, and plant-based beverages;",
       "hist": [
         {
-          "d": "2026-06-01",
-          "c": 77.67
-        },
-        {
           "d": "2026-06-02",
-          "c": 77.44
+          "c": 77.02
         },
         {
           "d": "2026-06-03",
-          "c": 77.79
+          "c": 77.36
         },
         {
           "d": "2026-06-04",
-          "c": 75.87
+          "c": 75.46
         },
         {
           "d": "2026-06-05",
-          "c": 78.5
+          "c": 78.07
         },
         {
           "d": "2026-06-08",
-          "c": 78.56
+          "c": 78.13
         },
         {
           "d": "2026-06-09",
-          "c": 80.34
+          "c": 79.9
         },
         {
           "d": "2026-06-10",
-          "c": 82.56
+          "c": 82.11
         },
         {
           "d": "2026-06-11",
-          "c": 81.51
+          "c": 81.06
         },
         {
           "d": "2026-06-12",
-          "c": 81.6
+          "c": 81.15
         },
         {
           "d": "2026-06-15",
-          "c": 80.43
+          "c": 79.99
         },
         {
           "d": "2026-06-16",
-          "c": 79.8
+          "c": 79.36
         },
         {
           "d": "2026-06-17",
-          "c": 79.46
+          "c": 79.02
         },
         {
           "d": "2026-06-18",
-          "c": 78.92
+          "c": 78.48
         },
         {
           "d": "2026-06-22",
-          "c": 79.06
+          "c": 78.62
         },
         {
           "d": "2026-06-23",
-          "c": 79.83
+          "c": 79.39
         },
         {
           "d": "2026-06-24",
-          "c": 80.12
+          "c": 79.68
         },
         {
           "d": "2026-06-25",
-          "c": 79.94
+          "c": 79.5
         },
         {
           "d": "2026-06-26",
-          "c": 82.14
+          "c": 81.69
         },
         {
           "d": "2026-06-29",
-          "c": 82.16
-        },
-        {
-          "d": "2026-06-30",
-          "c": 80.79
-        },
-        {
-          "d": "2026-07-01",
-          "c": 80.81
-        },
-        {
-          "d": "2026-07-02",
-          "c": 83.64
-        },
-        {
-          "d": "2026-07-06",
-          "c": 82.47
-        },
-        {
-          "d": "2026-07-07",
-          "c": 83.55
-        },
-        {
-          "d": "2026-07-08",
-          "c": 82.91
-        },
-        {
-          "d": "2026-07-09",
-          "c": 82.14
-        },
-        {
-          "d": "2026-07-10",
-          "c": 82.99
-        },
-        {
-          "d": "2026-07-13",
-          "c": 83.75
-        },
-        {
-          "d": "2026-07-14",
-          "c": 82.59
-        },
-        {
-          "d": "2026-07-15",
-          "c": 81.96
-        },
-        {
-          "d": "2026-07-16",
-          "c": 84.42
-        },
-        {
-          "d": "2026-07-17",
-          "c": 81.08
-        },
-        {
-          "d": "2026-07-20",
-          "c": 81.63
-        },
-        {
-          "d": "2026-07-21",
-          "c": 81.48
-        },
-        {
-          "d": "2026-07-22",
           "c": 81.71
         },
         {
+          "d": "2026-06-30",
+          "c": 80.34
+        },
+        {
+          "d": "2026-07-01",
+          "c": 80.36
+        },
+        {
+          "d": "2026-07-02",
+          "c": 83.18
+        },
+        {
+          "d": "2026-07-06",
+          "c": 82.01
+        },
+        {
+          "d": "2026-07-07",
+          "c": 83.09
+        },
+        {
+          "d": "2026-07-08",
+          "c": 82.45
+        },
+        {
+          "d": "2026-07-09",
+          "c": 81.69
+        },
+        {
+          "d": "2026-07-10",
+          "c": 82.54
+        },
+        {
+          "d": "2026-07-13",
+          "c": 83.29
+        },
+        {
+          "d": "2026-07-14",
+          "c": 82.13
+        },
+        {
+          "d": "2026-07-15",
+          "c": 81.51
+        },
+        {
+          "d": "2026-07-16",
+          "c": 83.95
+        },
+        {
+          "d": "2026-07-17",
+          "c": 80.63
+        },
+        {
+          "d": "2026-07-20",
+          "c": 81.18
+        },
+        {
+          "d": "2026-07-21",
+          "c": 81.03
+        },
+        {
+          "d": "2026-07-22",
+          "c": 81.26
+        },
+        {
           "d": "2026-07-23",
-          "c": 80.69
+          "c": 80.24
         },
         {
           "d": "2026-07-24",
-          "c": 81.76
+          "c": 81.31
         },
         {
           "d": "2026-07-27",
-          "c": 83.57
+          "c": 83.11
         },
         {
           "d": "2026-07-28",
-          "c": 87.75
+          "c": 87.26
         },
         {
           "d": "2026-07-29",
-          "c": 88.55
-        },
-        {
-          "d": "2026-07-30",
-          "c": 87.97
-        },
-        {
-          "d": "2026-07-31",
-          "c": 87.07
-        },
-        {
-          "d": "2026-08-03",
-          "c": 86.34
-        },
-        {
-          "d": "2026-08-04",
-          "c": 86.05
-        },
-        {
-          "d": "2026-08-05",
-          "c": 86.31
-        },
-        {
-          "d": "2026-08-06",
-          "c": 86.33
-        },
-        {
-          "d": "2026-08-07",
-          "c": 86.53
-        },
-        {
-          "d": "2026-08-10",
-          "c": 86.35
-        },
-        {
-          "d": "2026-08-11",
-          "c": 85.97
-        },
-        {
-          "d": "2026-08-12",
-          "c": 86.2
-        },
-        {
-          "d": "2026-08-13",
-          "c": 86.9
-        },
-        {
-          "d": "2026-08-14",
-          "c": 87.19
-        },
-        {
-          "d": "2026-08-17",
-          "c": 86.46
-        },
-        {
-          "d": "2026-08-18",
-          "c": 88.29
-        },
-        {
-          "d": "2026-08-19",
-          "c": 89.81
-        },
-        {
-          "d": "2026-08-20",
-          "c": 89.96
-        },
-        {
-          "d": "2026-08-21",
-          "c": 90.56
-        },
-        {
-          "d": "2026-08-24",
-          "c": 91.44
-        },
-        {
-          "d": "2026-08-25",
-          "c": 91.1
-        },
-        {
-          "d": "2026-08-26",
-          "c": 89.55
-        },
-        {
-          "d": "2026-08-27",
-          "c": 88.53
-        },
-        {
-          "d": "2026-08-28",
-          "c": 89.13
-        },
-        {
-          "d": "2026-08-31",
-          "c": 88.14
-        },
-        {
-          "d": "2026-09-01",
-          "c": 87.48
-        },
-        {
-          "d": "2026-09-02",
-          "c": 87.72
-        },
-        {
-          "d": "2026-09-03",
-          "c": 88.28
-        },
-        {
-          "d": "2026-09-04",
-          "c": 87.55
-        },
-        {
-          "d": "2026-09-08",
-          "c": 87.84
-        },
-        {
-          "d": "2026-09-09",
-          "c": 87.03
-        },
-        {
-          "d": "2026-09-10",
-          "c": 87.31
-        },
-        {
-          "d": "2026-09-11",
-          "c": 87.77
-        },
-        {
-          "d": "2026-09-14",
-          "c": 88.82
-        },
-        {
-          "d": "2026-09-15",
-          "c": 88.71
-        },
-        {
-          "d": "2026-09-16",
-          "c": 87.87
-        },
-        {
-          "d": "2026-09-17",
           "c": 88.06
         },
         {
-          "d": "2026-09-18",
-          "c": 88.25
+          "d": "2026-07-30",
+          "c": 87.48
         },
         {
-          "d": "2026-09-21",
-          "c": 87.12
+          "d": "2026-07-31",
+          "c": 86.59
         },
         {
-          "d": "2026-09-22",
-          "c": 88.61
+          "d": "2026-08-03",
+          "c": 85.87
         },
         {
-          "d": "2026-09-23",
-          "c": 88.09
+          "d": "2026-08-04",
+          "c": 85.57
         },
         {
-          "d": "2026-09-24",
-          "c": 88.1
+          "d": "2026-08-05",
+          "c": 85.84
         },
         {
-          "d": "2026-09-25",
+          "d": "2026-08-06",
+          "c": 85.86
+        },
+        {
+          "d": "2026-08-07",
+          "c": 86.06
+        },
+        {
+          "d": "2026-08-10",
+          "c": 85.88
+        },
+        {
+          "d": "2026-08-11",
+          "c": 85.49
+        },
+        {
+          "d": "2026-08-12",
+          "c": 85.72
+        },
+        {
+          "d": "2026-08-13",
+          "c": 86.42
+        },
+        {
+          "d": "2026-08-14",
+          "c": 86.71
+        },
+        {
+          "d": "2026-08-17",
+          "c": 85.99
+        },
+        {
+          "d": "2026-08-18",
           "c": 87.81
         },
         {
+          "d": "2026-08-19",
+          "c": 89.32
+        },
+        {
+          "d": "2026-08-20",
+          "c": 89.47
+        },
+        {
+          "d": "2026-08-21",
+          "c": 90.06
+        },
+        {
+          "d": "2026-08-24",
+          "c": 90.94
+        },
+        {
+          "d": "2026-08-25",
+          "c": 90.59
+        },
+        {
+          "d": "2026-08-26",
+          "c": 89.05
+        },
+        {
+          "d": "2026-08-27",
+          "c": 88.04
+        },
+        {
+          "d": "2026-08-28",
+          "c": 88.64
+        },
+        {
+          "d": "2026-08-31",
+          "c": 87.66
+        },
+        {
+          "d": "2026-09-01",
+          "c": 86.99
+        },
+        {
+          "d": "2026-09-02",
+          "c": 87.23
+        },
+        {
+          "d": "2026-09-03",
+          "c": 87.8
+        },
+        {
+          "d": "2026-09-04",
+          "c": 87.06
+        },
+        {
+          "d": "2026-09-08",
+          "c": 87.35
+        },
+        {
+          "d": "2026-09-09",
+          "c": 86.55
+        },
+        {
+          "d": "2026-09-10",
+          "c": 86.83
+        },
+        {
+          "d": "2026-09-11",
+          "c": 87.28
+        },
+        {
+          "d": "2026-09-14",
+          "c": 88.33
+        },
+        {
+          "d": "2026-09-15",
+          "c": 88.22
+        },
+        {
+          "d": "2026-09-16",
+          "c": 87.38
+        },
+        {
+          "d": "2026-09-17",
+          "c": 87.57
+        },
+        {
+          "d": "2026-09-18",
+          "c": 87.76
+        },
+        {
+          "d": "2026-09-21",
+          "c": 86.64
+        },
+        {
+          "d": "2026-09-22",
+          "c": 88.12
+        },
+        {
+          "d": "2026-09-23",
+          "c": 87.6
+        },
+        {
+          "d": "2026-09-24",
+          "c": 87.61
+        },
+        {
+          "d": "2026-09-25",
+          "c": 87.32
+        },
+        {
           "d": "2026-09-28",
-          "c": 87.18
+          "c": 86.7
         },
         {
           "d": "2026-09-29",
-          "c": 86.84
+          "c": 86.36
         },
         {
           "d": "2026-09-30",
-          "c": 86.08
+          "c": 85.6
         },
         {
           "d": "2026-10-01",
-          "c": 86.1
+          "c": 85.62
         },
         {
           "d": "2026-10-02",
-          "c": 85.65
+          "c": 85.18
         },
         {
           "d": "2026-10-05",
-          "c": 86.51
+          "c": 86.03
         },
         {
           "d": "2026-10-06",
-          "c": 86.17
+          "c": 85.69
         },
         {
           "d": "2026-10-07",
-          "c": 85.82
+          "c": 85.35
         },
         {
           "d": "2026-10-08",
-          "c": 87.77
+          "c": 87.29
         },
         {
           "d": "2026-10-09",
-          "c": 88.05
+          "c": 87.56
         },
         {
           "d": "2026-10-12",
-          "c": 89.79
+          "c": 89.29
         },
         {
           "d": "2026-10-13",
-          "c": 90.11
+          "c": 89.61
         },
         {
           "d": "2026-10-14",
-          "c": 91.78
+          "c": 91.27
         },
         {
           "d": "2026-10-15",
-          "c": 92.0
+          "c": 91.49
         },
         {
           "d": "2026-10-16",
-          "c": 93.9
+          "c": 93.38
         },
         {
           "d": "2026-10-19",
-          "c": 93.42
+          "c": 92.9
         },
         {
           "d": "2026-10-20",
-          "c": 93.49
+          "c": 92.97
         },
         {
           "d": "2026-10-21",
-          "c": 92.68
+          "c": 92.17
         },
         {
           "d": "2026-10-22",
-          "c": 95.34
+          "c": 94.81
         },
         {
           "d": "2026-10-23",
-          "c": 92.71
+          "c": 92.2
         },
         {
           "d": "2026-10-26",
-          "c": 92.7
+          "c": 92.19
         },
         {
           "d": "2026-10-27",
-          "c": 91.18
+          "c": 90.68
         },
         {
           "d": "2026-10-28",
-          "c": 91.73
+          "c": 91.22
         },
         {
           "d": "2026-10-29",
-          "c": 92.82
+          "c": 92.31
         },
         {
           "d": "2026-10-30",
-          "c": 94.08
+          "c": 93.56
         },
         {
           "d": "2026-11-02",
-          "c": 95.83
+          "c": 95.3
         },
         {
           "d": "2026-11-03",
-          "c": 94.8
+          "c": 94.28
         },
         {
           "d": "2026-11-04",
-          "c": 95.8
+          "c": 95.27
         },
         {
           "d": "2026-11-05",
-          "c": 95.73
+          "c": 95.2
         },
         {
           "d": "2026-11-06",
-          "c": 95.67
+          "c": 95.14
         },
         {
           "d": "2026-11-09",
-          "c": 96.03
+          "c": 95.5
         },
         {
           "d": "2026-11-10",
-          "c": 96.91
+          "c": 96.37
         },
         {
           "d": "2026-11-11",
-          "c": 97.57
+          "c": 97.03
         },
         {
           "d": "2026-11-12",
-          "c": 97.44
+          "c": 96.9
         },
         {
           "d": "2026-11-13",
-          "c": 99.25
+          "c": 98.7
         },
         {
           "d": "2026-11-16",
-          "c": 99.48
+          "c": 98.93
         },
         {
           "d": "2026-11-17",
-          "c": 98.79
+          "c": 98.24
         },
         {
           "d": "2026-11-18",
-          "c": 98.09
+          "c": 97.55
         },
         {
           "d": "2026-11-19",
-          "c": 96.09
+          "c": 95.56
         },
         {
           "d": "2026-11-20",
-          "c": 96.99
+          "c": 96.45
         },
         {
           "d": "2026-11-23",
-          "c": 95.88
+          "c": 95.35
         },
         {
           "d": "2026-11-24",
-          "c": 97.62
+          "c": 97.08
         },
         {
           "d": "2026-11-25",
-          "c": 97.59
+          "c": 97.05
         },
         {
           "d": "2026-11-27",
-          "c": 97.4
+          "c": 96.86
         },
         {
           "d": "2026-11-30",
-          "c": 95.94
+          "c": 95.41
+        },
+        {
+          "d": "2026-12-01",
+          "c": 93.98
         }
       ],
       "ok": true
@@ -11667,23 +11679,19 @@
       "name": "ExxonMobil",
       "sector": "Energy",
       "market": "us",
-      "price": 161.5,
-      "chgPct": -0.22,
+      "price": 162.11,
+      "chgPct": -0.18,
       "up": false,
       "hi52": 188.5,
       "lo52": 114.61,
-      "mktcapB": 658.8,
-      "pe": 16.4,
-      "volume": 26191730,
-      "avgVol": 13904581,
-      "dividend": 265.0,
+      "mktcapB": 661.3,
+      "pe": 16.6,
+      "volume": 13226272,
+      "avgVol": 13908346,
+      "dividend": 264.0,
       "beta": 0.14,
       "desc": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally. The company operates through Upstream, Energy Products, Chemical Products, and Specialty Products segments. Its Upstream segment explores for and ",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 147.49
-        },
         {
           "d": "2026-06-02",
           "c": 147.67
@@ -12187,6 +12195,10 @@
         {
           "d": "2026-11-30",
           "c": 161.5
+        },
+        {
+          "d": "2026-12-01",
+          "c": 162.11
         }
       ],
       "ok": true
@@ -12196,23 +12208,19 @@
       "name": "Chevron Corp.",
       "sector": "Energy",
       "market": "us",
-      "price": 211.99,
-      "chgPct": -0.94,
+      "price": 213.61,
+      "chgPct": -0.41,
       "up": false,
       "hi52": 236.48,
       "lo52": 146.49,
-      "mktcapB": 413.6,
+      "mktcapB": 416.8,
       "pe": 15.6,
-      "volume": 14315201,
-      "avgVol": 8708381,
-      "dividend": 335.0,
+      "volume": 8841048,
+      "avgVol": 8676969,
+      "dividend": 333.0,
       "beta": 0.45,
       "desc": "Chevron Corporation, through its subsidiaries, engages in the integrated energy and chemicals operations. It operates through Upstream and Downstream segments. The Upstream segment engages in the exploration for, development, production, and transportation of crude oil and natural gas; processing, l",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 182.71
-        },
         {
           "d": "2026-06-02",
           "c": 184.4
@@ -12716,6 +12724,10 @@
         {
           "d": "2026-11-30",
           "c": 211.99
+        },
+        {
+          "d": "2026-12-01",
+          "c": 213.61
         }
       ],
       "ok": true
@@ -12727,23 +12739,19 @@
       "name": "Vanguard Total Market",
       "sector": "ETF",
       "market": "us",
-      "price": 361.08,
-      "chgPct": 0.09,
+      "price": 364.42,
+      "chgPct": 0.01,
       "up": true,
       "hi52": 385.12,
       "lo52": 310.4,
       "mktcapB": null,
-      "pe": 22.2,
-      "volume": 3908665,
-      "avgVol": 3552695,
+      "pe": 22.4,
+      "volume": 4250561,
+      "avgVol": 3594012,
       "dividend": 106.0,
       "beta": null,
       "desc": "The fund manager employs an indexing investment approach designed to track the performance of the CRSP U.S. Total Market Index (the “Target Index”), which represents 100% of the investable U.S. stock market, as determined by the index provider. Under normal circumstances, the fund invests at least 8",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 371.39
-        },
         {
           "d": "2026-06-02",
           "c": 372.35
@@ -13247,6 +13255,10 @@
         {
           "d": "2026-11-30",
           "c": 361.08
+        },
+        {
+          "d": "2026-12-01",
+          "c": 364.42
         }
       ],
       "ok": true
@@ -13256,23 +13268,19 @@
       "name": "Vanguard S&P 500",
       "sector": "ETF",
       "market": "us",
-      "price": 672.84,
-      "chgPct": 0.08,
+      "price": 679.33,
+      "chgPct": 0.04,
       "up": true,
       "hi52": 718.47,
       "lo52": 578.46,
       "mktcapB": null,
-      "pe": 22.7,
-      "volume": 9480487,
-      "avgVol": 8533239,
+      "pe": 22.9,
+      "volume": 14098242,
+      "avgVol": 8714698,
       "dividend": 107.0,
       "beta": null,
       "desc": "The fund manager employs an indexing investment approach designed to track the performance of the Standard & Poor's 500 Index, a widely recognized benchmark of U.S. stock market performance that is dominated by the stocks of large U.S. companies. The advisor attempts to replicate the target index by",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 693.49
-        },
         {
           "d": "2026-06-02",
           "c": 694.45
@@ -13776,6 +13784,10 @@
         {
           "d": "2026-11-30",
           "c": 672.84
+        },
+        {
+          "d": "2026-12-01",
+          "c": 679.33
         }
       ],
       "ok": true
@@ -13785,23 +13797,19 @@
       "name": "Invesco Nasdaq-100",
       "sector": "ETF",
       "market": "us",
-      "price": 658.15,
-      "chgPct": 1.16,
+      "price": 670.01,
+      "chgPct": 0.12,
       "up": true,
       "hi52": 762.86,
       "lo52": 555.6,
       "mktcapB": null,
-      "pe": 27.1,
-      "volume": 48002141,
-      "avgVol": 44024642,
+      "pe": 27.6,
+      "volume": 49851383,
+      "avgVol": 44785898,
       "dividend": 45.0,
       "beta": null,
       "desc": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index®, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securitie",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 741.15
-        },
         {
           "d": "2026-06-02",
           "c": 744.57
@@ -14305,6 +14313,10 @@
         {
           "d": "2026-11-30",
           "c": 658.15
+        },
+        {
+          "d": "2026-12-01",
+          "c": 670.01
         }
       ],
       "ok": true
@@ -14314,23 +14326,19 @@
       "name": "iShares MSCI World",
       "sector": "ETF",
       "market": "us",
-      "price": 128.65,
-      "chgPct": 1.3,
-      "up": true,
+      "price": 129.98,
+      "chgPct": -0.02,
+      "up": false,
       "hi52": 132.42,
       "lo52": 107.18,
       "mktcapB": null,
       "pe": null,
-      "volume": 99309,
-      "avgVol": 108669,
+      "volume": 35569,
+      "avgVol": 108697,
       "dividend": null,
       "beta": null,
       "desc": "",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 123.73
-        },
         {
           "d": "2026-06-02",
           "c": 124.29
@@ -14849,7 +14857,15 @@
         },
         {
           "d": "2026-11-30",
-          "c": NaN
+          "c": 128.65
+        },
+        {
+          "d": "2026-12-01",
+          "c": 129.99
+        },
+        {
+          "d": "2026-12-02",
+          "c": 129.98
         }
       ],
       "ok": true
@@ -14859,23 +14875,19 @@
       "name": "iShares Clean Energy",
       "sector": "ETF",
       "market": "us",
-      "price": 7.83,
-      "chgPct": 1.89,
+      "price": 8.05,
+      "chgPct": 0.35,
       "up": true,
       "hi52": 11.71,
       "lo52": 7.16,
       "mktcapB": null,
       "pe": null,
-      "volume": 122096,
-      "avgVol": 182966,
-      "dividend": null,
+      "volume": 124464,
+      "avgVol": 181405,
+      "dividend": 120.0,
       "beta": null,
       "desc": "",
       "hist": [
-        {
-          "d": "2026-06-01",
-          "c": 11.32
-        },
         {
           "d": "2026-06-02",
           "c": 11.59
@@ -15394,7 +15406,15 @@
         },
         {
           "d": "2026-11-30",
-          "c": NaN
+          "c": 7.83
+        },
+        {
+          "d": "2026-12-01",
+          "c": 8.01
+        },
+        {
+          "d": "2026-12-02",
+          "c": 8.05
         }
       ],
       "ok": true
