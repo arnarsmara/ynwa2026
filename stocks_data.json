@@ -1,12 +1,12 @@
 {
-  "updated": "31.12.2026 20:43:39",
-  "updated_ts": 1798749819,
+  "updated": "01.01.2027 21:03:38",
+  "updated_ts": 1798837418,
   "indices": [
     {
       "sym": "^GSPC",
       "name": "S&P 500",
-      "price": 7259.73,
-      "chgPct": -0.98,
+      "price": 7265.61,
+      "chgPct": -0.9,
       "up": false,
       "ok": true,
       "sector": "Index",
@@ -21,10 +21,6 @@
       "beta": null,
       "desc": "",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 7499.36
-        },
         {
           "d": "2026-07-01",
           "c": 7483.23
@@ -535,15 +531,15 @@
         },
         {
           "d": "2026-12-31",
-          "c": 7259.73
+          "c": 7265.61
         }
       ]
     },
     {
       "sym": "^IXIC",
       "name": "Nasdaq",
-      "price": 24465.01,
-      "chgPct": -1.06,
+      "price": 24493.17,
+      "chgPct": -0.95,
       "up": false,
       "ok": true,
       "sector": "Index",
@@ -558,10 +554,6 @@
       "beta": null,
       "desc": "",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 26213.72
-        },
         {
           "d": "2026-07-01",
           "c": 26040.03
@@ -1072,15 +1064,15 @@
         },
         {
           "d": "2026-12-31",
-          "c": 24465.01
+          "c": 24493.17
         }
       ]
     },
     {
       "sym": "^DJI",
       "name": "Dow Jones",
-      "price": 49494.01,
-      "chgPct": -0.94,
+      "price": 49520.78,
+      "chgPct": -0.88,
       "up": false,
       "ok": true,
       "sector": "Index",
@@ -1095,10 +1087,6 @@
       "beta": null,
       "desc": "",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 52319.2
-        },
         {
           "d": "2026-07-01",
           "c": 52305.24
@@ -1609,14 +1597,14 @@
         },
         {
           "d": "2026-12-31",
-          "c": 49494.01
+          "c": 49520.78
         }
       ]
     },
     {
       "sym": "^FTSE",
       "name": "FTSE 100",
-      "price": 10960.29,
+      "price": 10960.3,
       "chgPct": 0.05,
       "up": true,
       "ok": true,
@@ -2150,15 +2138,15 @@
         },
         {
           "d": "2026-12-31",
-          "c": 10960.29
+          "c": 10960.3
         }
       ]
     },
     {
       "sym": "^VIX",
       "name": "VIX",
-      "price": 17.87,
-      "chgPct": 6.31,
+      "price": 17.69,
+      "chgPct": 5.23,
       "up": true,
       "ok": true,
       "sector": "Index",
@@ -2173,10 +2161,6 @@
       "beta": null,
       "desc": "",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 16.45
-        },
         {
           "d": "2026-07-01",
           "c": 16.59
@@ -2695,7 +2679,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 17.87
+          "c": 17.69
         }
       ]
     }
@@ -2706,23 +2690,19 @@
       "name": "Apple Inc.",
       "sector": "Tech",
       "market": "us",
-      "price": 337.25,
-      "chgPct": -0.78,
+      "price": 337.33,
+      "chgPct": -0.76,
       "up": false,
       "hi52": 360.83,
       "lo52": 243.42,
-      "mktcapB": 4901.0,
+      "mktcapB": 4902.1,
       "pe": 37.6,
-      "volume": 12999102,
-      "avgVol": 43382141,
+      "volume": 26226685,
+      "avgVol": 43223215,
       "dividend": 32.0,
       "beta": 1.07,
       "desc": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch,",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 288.89
-        },
         {
           "d": "2026-07-01",
           "c": 293.9
@@ -3233,7 +3213,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 337.27
+          "c": 337.33
         }
       ],
       "ok": true
@@ -3243,23 +3223,19 @@
       "name": "Microsoft Corp.",
       "sector": "Tech",
       "market": "us",
-      "price": 457.04,
-      "chgPct": -0.98,
+      "price": 457.31,
+      "chgPct": -0.92,
       "up": false,
       "hi52": 559.15,
       "lo52": 349.2,
-      "mktcapB": 3394.1,
+      "mktcapB": 3396.1,
       "pe": 23.9,
-      "volume": 7067866,
-      "avgVol": 25336241,
-      "dividend": 85.0,
+      "volume": 14545148,
+      "avgVol": 25254574,
+      "dividend": 86.0,
       "beta": 1.06,
       "desc": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tool",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 371.6
-        },
         {
           "d": "2026-07-01",
           "c": 382.82
@@ -3770,7 +3746,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 457.04
+          "c": 457.31
         }
       ],
       "ok": true
@@ -3780,23 +3756,19 @@
       "name": "NVIDIA Corp.",
       "sector": "Tech",
       "market": "us",
-      "price": 134.52,
-      "chgPct": -1.07,
+      "price": 134.85,
+      "chgPct": -0.83,
       "up": false,
       "hi52": 243.37,
       "lo52": 118.25,
-      "mktcapB": 3228.6,
-      "pe": 14.4,
-      "volume": 104126799,
-      "avgVol": 233776552,
-      "dividend": 73.0,
+      "mktcapB": 3236.4,
+      "pe": 14.5,
+      "volume": 139787428,
+      "avgVol": 234461511,
+      "dividend": 74.0,
       "beta": 2.32,
       "desc": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and n",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 199.55
-        },
         {
           "d": "2026-07-01",
           "c": 197.04
@@ -4307,7 +4279,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 134.52
+          "c": 134.85
         }
       ],
       "ok": true
@@ -4317,23 +4289,19 @@
       "name": "Tesla Inc.",
       "sector": "Tech",
       "market": "us",
-      "price": 390.57,
-      "chgPct": 0.97,
+      "price": 389.99,
+      "chgPct": 0.82,
       "up": true,
       "hi52": 458.34,
       "lo52": 297.38,
-      "mktcapB": 1543.8,
-      "pe": 434.0,
-      "volume": 19060229,
-      "avgVol": 34794736,
+      "mktcapB": 1541.5,
+      "pe": 428.6,
+      "volume": 24078697,
+      "avgVol": 34686155,
       "dividend": null,
       "beta": 1.71,
       "desc": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as ",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 420.6
-        },
         {
           "d": "2026-07-01",
           "c": 425.3
@@ -4844,7 +4812,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 390.57
+          "c": 389.99
         }
       ],
       "ok": true
@@ -4854,23 +4822,19 @@
       "name": "Alphabet Inc.",
       "sector": "Tech",
       "market": "us",
-      "price": 280.51,
-      "chgPct": -0.53,
+      "price": 281.25,
+      "chgPct": -0.27,
       "up": false,
       "hi52": 408.61,
       "lo52": 259.0,
-      "mktcapB": 3448.6,
+      "mktcapB": 3457.7,
       "pe": 14.7,
-      "volume": 11337666,
-      "avgVol": 34391680,
+      "volume": 20620335,
+      "avgVol": 34194855,
       "dividend": 31.0,
       "beta": 1.2,
       "desc": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ad",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 356.87
-        },
         {
           "d": "2026-07-01",
           "c": 360.7
@@ -5381,7 +5345,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 280.51
+          "c": 281.25
         }
       ],
       "ok": true
@@ -5391,23 +5355,19 @@
       "name": "Amazon.com Inc.",
       "sector": "Tech",
       "market": "us",
-      "price": 269.82,
-      "chgPct": -0.76,
+      "price": 270.02,
+      "chgPct": -0.69,
       "up": false,
       "hi52": 287.2,
       "lo52": 196.0,
-      "mktcapB": 2917.6,
+      "mktcapB": 2919.8,
       "pe": 21.8,
-      "volume": 13639033,
-      "avgVol": 42621466,
+      "volume": 24728419,
+      "avgVol": 42487501,
       "dividend": null,
       "beta": 1.46,
       "desc": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufact",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 238.34
-        },
         {
           "d": "2026-07-01",
           "c": 241.7
@@ -5918,7 +5878,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 269.82
+          "c": 270.02
         }
       ],
       "ok": true
@@ -5928,23 +5888,19 @@
       "name": "Meta Platforms",
       "sector": "Tech",
       "market": "us",
-      "price": 697.85,
-      "chgPct": -1.02,
+      "price": 703.13,
+      "chgPct": -0.27,
       "up": false,
       "hi52": 779.82,
       "lo52": 520.26,
-      "mktcapB": 1783.9,
-      "pe": 23.8,
-      "volume": 5389802,
-      "avgVol": 17579511,
+      "mktcapB": 1797.4,
+      "pe": 24.0,
+      "volume": 14042412,
+      "avgVol": 17605595,
       "dividend": 30.0,
       "beta": 1.26,
       "desc": "Meta Platforms, Inc. engages in the development of products that enable people to connect and share with friends and family through mobile devices, personal computers, virtual reality (VR) headsets, and AI glasses in the United States, Canada, Europe, Asia-Pacific, and internationally. It operates t",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 562.42
-        },
         {
           "d": "2026-07-01",
           "c": 611.96
@@ -6455,7 +6411,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 697.87
+          "c": 703.13
         }
       ],
       "ok": true
@@ -6465,23 +6421,19 @@
       "name": "Netflix Inc.",
       "sector": "Tech",
       "market": "us",
-      "price": 62.33,
+      "price": 62.34,
       "chgPct": 0.14,
       "up": true,
       "hi52": 108.95,
       "lo52": 56.56,
       "mktcapB": 256.0,
       "pe": 18.0,
-      "volume": 18553732,
-      "avgVol": 40966266,
+      "volume": 27133269,
+      "avgVol": 40738098,
       "dividend": null,
       "beta": 1.59,
       "desc": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected de",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 71.4
-        },
         {
           "d": "2026-07-01",
           "c": 74.19
@@ -6992,7 +6944,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 62.33
+          "c": 62.34
         }
       ],
       "ok": true
@@ -7002,23 +6954,19 @@
       "name": "JPMorgan Chase",
       "sector": "Finance",
       "market": "us",
-      "price": 305.07,
-      "chgPct": -1.06,
+      "price": 305.29,
+      "chgPct": -0.99,
       "up": false,
       "hi52": 366.5,
       "lo52": 279.1,
-      "mktcapB": 810.1,
+      "mktcapB": 810.7,
       "pe": 12.8,
-      "volume": 2309134,
-      "avgVol": 7500977,
-      "dividend": 214.0,
+      "volume": 5128966,
+      "avgVol": 7456622,
+      "dividend": 216.0,
       "beta": 1.03,
       "desc": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. It operates in three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 324.24
-        },
         {
           "d": "2026-07-01",
           "c": 330.92
@@ -7529,7 +7477,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 305.07
+          "c": 305.29
         }
       ],
       "ok": true
@@ -7539,23 +7487,19 @@
       "name": "Goldman Sachs",
       "sector": "Finance",
       "market": "us",
-      "price": 796.4,
-      "chgPct": -0.71,
+      "price": 797.02,
+      "chgPct": -0.63,
       "up": false,
       "hi52": 1153.99,
       "lo52": 770.09,
-      "mktcapB": 229.7,
+      "mktcapB": 229.9,
       "pe": 11.5,
-      "volume": 733721,
-      "avgVol": 2242582,
-      "dividend": 249.0,
+      "volume": 1396080,
+      "avgVol": 2223777,
+      "dividend": 251.0,
       "beta": 1.28,
       "desc": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middle East, Africa, and Asia. It operates through three segments: Global Banking & Markets, Asset & Weal",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 1000.51
-        },
         {
           "d": "2026-07-01",
           "c": 1008.67
@@ -8066,7 +8010,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 796.4
+          "c": 797.02
         }
       ],
       "ok": true
@@ -8076,23 +8020,19 @@
       "name": "Visa Inc.",
       "sector": "Finance",
       "market": "us",
-      "price": 435.51,
-      "chgPct": -2.1,
+      "price": 434.24,
+      "chgPct": -2.38,
       "up": false,
       "hi52": 448.63,
       "lo52": 293.89,
-      "mktcapB": 811.9,
-      "pe": 35.3,
-      "volume": 2625173,
-      "avgVol": 6406692,
-      "dividend": 70.0,
+      "mktcapB": 809.6,
+      "pe": 34.9,
+      "volume": 7152419,
+      "avgVol": 6436603,
+      "dividend": 72.0,
       "beta": 0.77,
       "desc": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions. The company also offers credit, debit, and prepaid card products; tap to p",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 341.82
-        },
         {
           "d": "2026-07-01",
           "c": 349.78
@@ -8603,7 +8543,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 435.5
+          "c": 434.24
         }
       ],
       "ok": true
@@ -8613,23 +8553,19 @@
       "name": "Bank of America",
       "sector": "Finance",
       "market": "us",
-      "price": 46.44,
-      "chgPct": -0.6,
+      "price": 46.49,
+      "chgPct": -0.49,
       "up": false,
       "hi52": 65.23,
       "lo52": 43.55,
-      "mktcapB": 320.4,
+      "mktcapB": 320.8,
       "pe": 11.1,
-      "volume": 10679354,
-      "avgVol": 40240536,
-      "dividend": 274.0,
+      "volume": 19337601,
+      "avgVol": 39595377,
+      "dividend": 275.0,
       "beta": 1.19,
       "desc": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global We",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 56.31
-        },
         {
           "d": "2026-07-01",
           "c": 57.67
@@ -9140,7 +9076,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 46.44
+          "c": 46.49
         }
       ],
       "ok": true
@@ -9150,23 +9086,19 @@
       "name": "Johnson & Johnson",
       "sector": "Health",
       "market": "us",
-      "price": 256.83,
-      "chgPct": -0.46,
+      "price": 257.09,
+      "chgPct": -0.36,
       "up": false,
       "hi52": 290.25,
       "lo52": 200.91,
-      "mktcapB": 618.3,
+      "mktcapB": 618.9,
       "pe": 39.0,
-      "volume": 1569298,
-      "avgVol": 7755347,
+      "volume": 4575002,
+      "avgVol": 7696533,
       "dividend": 208.0,
       "beta": 0.2,
       "desc": "Johnson & Johnson, together with its subsidiaries, engages in the research and development, manufacture, and sale of a range of products in the healthcare field worldwide. It operates in two segments, Innovative Medicine and MedTech. The Innovative Medicine segment offers products for various therap",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 251.47
-        },
         {
           "d": "2026-07-01",
           "c": 251.48
@@ -9677,7 +9609,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 256.83
+          "c": 257.09
         }
       ],
       "ok": true
@@ -9687,23 +9619,19 @@
       "name": "Pfizer Inc.",
       "sector": "Health",
       "market": "us",
-      "price": 26.33,
-      "chgPct": -0.92,
+      "price": 26.41,
+      "chgPct": -0.64,
       "up": false,
       "hi52": 31.44,
       "lo52": 23.62,
-      "mktcapB": 150.1,
-      "pe": 37.6,
-      "volume": 12927193,
-      "avgVol": 34677268,
-      "dividend": 648.0,
+      "mktcapB": 150.5,
+      "pe": 38.3,
+      "volume": 22327901,
+      "avgVol": 34547963,
+      "dividend": 651.0,
       "beta": 0.31,
       "desc": "Pfizer Inc. discovers, develops, manufactures, markets, distributes, and sells biopharmaceutical products in the United States and internationally. It operates in three segments: Biopharma, PC1, and Pfizer Ignite. The company offers internal medicine products, including cardiovascular metabolic dise",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 23.33
-        },
         {
           "d": "2026-07-01",
           "c": 23.13
@@ -10214,7 +10142,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 26.33
+          "c": 26.41
         }
       ],
       "ok": true
@@ -10224,23 +10152,19 @@
       "name": "UnitedHealth",
       "sector": "Health",
       "market": "us",
-      "price": 349.32,
-      "chgPct": 0.09,
+      "price": 350.1,
+      "chgPct": 0.32,
       "up": true,
       "hi52": 461.62,
       "lo52": 255.97,
-      "mktcapB": 313.0,
-      "pe": 19.9,
-      "volume": 2133673,
-      "avgVol": 6370261,
-      "dividend": 266.0,
+      "mktcapB": 313.7,
+      "pe": 20.0,
+      "volume": 3541646,
+      "avgVol": 6364096,
+      "dividend": 265.0,
       "beta": 0.56,
       "desc": "UnitedHealth Group Incorporated operates as a health care company in the United States and internationally. It operates through four segments: Optum Health, Optum Insight, Optum Rx; and UnitedHealthcare. The Optum Health segment provides care delivery, care management, wellness and consumer engageme",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 410.44
-        },
         {
           "d": "2026-07-01",
           "c": 421.21
@@ -10751,7 +10675,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 349.32
+          "c": 350.1
         }
       ],
       "ok": true
@@ -10761,23 +10685,19 @@
       "name": "Walmart Inc.",
       "sector": "Consumer",
       "market": "us",
-      "price": 123.27,
-      "chgPct": 0.03,
-      "up": true,
+      "price": 123.21,
+      "chgPct": -0.02,
+      "up": false,
       "hi52": 135.16,
       "lo52": 102.15,
-      "mktcapB": 976.1,
+      "mktcapB": 975.6,
       "pe": 47.0,
-      "volume": 5232130,
-      "avgVol": 22513595,
+      "volume": 10922076,
+      "avgVol": 22321303,
       "dividend": 80.0,
       "beta": 0.51,
       "desc": "Walmart Inc. engages in the operation of retail and wholesale stores and clubs, ecommerce websites, and mobile applications worldwide. The company operates through three segments: Walmart U.S., Walmart International, and Sam's Club U.S. It operates supercenters, supermarkets, warehouse clubs, cash a",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 112.76
-        },
         {
           "d": "2026-07-01",
           "c": 108.34
@@ -11288,7 +11208,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 123.27
+          "c": 123.21
         }
       ],
       "ok": true
@@ -11298,23 +11218,19 @@
       "name": "Coca-Cola",
       "sector": "Consumer",
       "market": "us",
-      "price": 93.39,
-      "chgPct": -0.87,
+      "price": 93.24,
+      "chgPct": -1.02,
       "up": false,
       "hi52": 100.56,
       "lo52": 67.27,
-      "mktcapB": 401.7,
-      "pe": 27.4,
-      "volume": 4572898,
-      "avgVol": 18281055,
-      "dividend": 225.0,
+      "mktcapB": 401.1,
+      "pe": 27.3,
+      "volume": 11063034,
+      "avgVol": 18160000,
+      "dividend": 227.0,
       "beta": 0.26,
       "desc": "The Coca-Cola Company, a beverage company, manufactures and sells various nonalcoholic beverages in the United States and internationally. The company provides Trademark Coca-Cola, sparkling soft drinks and flavors; water, sports, coffee, and tea; juice, value-added dairy, and plant-based beverages;",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 80.34
-        },
         {
           "d": "2026-07-01",
           "c": 80.36
@@ -11825,7 +11741,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 93.39
+          "c": 93.24
         }
       ],
       "ok": true
@@ -11835,23 +11751,19 @@
       "name": "ExxonMobil",
       "sector": "Energy",
       "market": "us",
-      "price": 163.01,
-      "chgPct": 0.68,
+      "price": 163.73,
+      "chgPct": 1.12,
       "up": true,
       "hi52": 188.5,
       "lo52": 118.27,
-      "mktcapB": 664.9,
+      "mktcapB": 667.9,
       "pe": 16.8,
-      "volume": 6303178,
-      "avgVol": 13547817,
-      "dividend": 265.0,
+      "volume": 21993406,
+      "avgVol": 13713853,
+      "dividend": 261.0,
       "beta": 0.19,
       "desc": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally. The company operates through Upstream, Energy Products, Chemical Products, and Specialty Products segments. Its Upstream segment explores for and ",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 134.99
-        },
         {
           "d": "2026-07-01",
           "c": 134.55
@@ -12362,7 +12274,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 163.01
+          "c": 163.73
         }
       ],
       "ok": true
@@ -12372,23 +12284,19 @@
       "name": "Chevron Corp.",
       "sector": "Energy",
       "market": "us",
-      "price": 215.08,
-      "chgPct": 0.83,
+      "price": 215.87,
+      "chgPct": 1.2,
       "up": true,
       "hi52": 236.48,
       "lo52": 151.25,
-      "mktcapB": 419.7,
-      "pe": 15.8,
-      "volume": 3677908,
-      "avgVol": 7889296,
-      "dividend": 334.0,
+      "mktcapB": 421.2,
+      "pe": 15.5,
+      "volume": 12344837,
+      "avgVol": 7994447,
+      "dividend": 330.0,
       "beta": 0.49,
       "desc": "Chevron Corporation, through its subsidiaries, engages in the integrated energy and chemicals operations. It operates through Upstream and Downstream segments. The Upstream segment engages in the exploration for, development, production, and transportation of crude oil and natural gas; processing, l",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 162.97
-        },
         {
           "d": "2026-07-01",
           "c": 162.9
@@ -12899,7 +12807,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 215.08
+          "c": 215.87
         }
       ],
       "ok": true
@@ -12911,23 +12819,19 @@
       "name": "Vanguard Total Market",
       "sector": "ETF",
       "market": "us",
-      "price": 356.24,
-      "chgPct": -0.93,
+      "price": 356.39,
+      "chgPct": -0.88,
       "up": false,
       "hi52": 385.12,
       "lo52": 310.4,
       "mktcapB": null,
       "pe": 21.4,
-      "volume": 4700608,
-      "avgVol": 3939569,
+      "volume": 5617549,
+      "avgVol": 3946547,
       "dividend": 109.0,
       "beta": null,
       "desc": "The fund manager employs an indexing investment approach designed to track the performance of the CRSP U.S. Total Market Index (the “Target Index”), which represents 100% of the investable U.S. stock market, as determined by the index provider. Under normal circumstances, the fund invests at least 8",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 367.96
-        },
         {
           "d": "2026-07-01",
           "c": 367.2
@@ -13438,7 +13342,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 356.23
+          "c": 356.39
         }
       ],
       "ok": true
@@ -13448,23 +13352,19 @@
       "name": "Vanguard S&P 500",
       "sector": "ETF",
       "market": "us",
-      "price": 664.69,
-      "chgPct": -0.9,
+      "price": 665.01,
+      "chgPct": -0.85,
       "up": false,
       "hi52": 718.47,
       "lo52": 578.46,
       "mktcapB": null,
       "pe": 21.9,
-      "volume": 5856059,
-      "avgVol": 9248100,
+      "volume": 8029250,
+      "avgVol": 9242157,
       "dividend": 110.0,
       "beta": null,
       "desc": "The fund manager employs an indexing investment approach designed to track the performance of the Standard & Poor's 500 Index, a widely recognized benchmark of U.S. stock market performance that is dominated by the stocks of large U.S. companies. The advisor attempts to replicate the target index by",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 682.96
-        },
         {
           "d": "2026-07-01",
           "c": 681.62
@@ -13975,7 +13875,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 664.69
+          "c": 665.01
         }
       ],
       "ok": true
@@ -13985,23 +13885,19 @@
       "name": "Invesco Nasdaq-100",
       "sector": "ETF",
       "market": "us",
-      "price": 662.13,
-      "chgPct": -1.12,
+      "price": 662.52,
+      "chgPct": -1.06,
       "up": false,
       "hi52": 762.86,
       "lo52": 555.6,
       "mktcapB": null,
       "pe": 24.9,
-      "volume": 27452672,
-      "avgVol": 47178396,
+      "volume": 33883396,
+      "avgVol": 47156901,
       "dividend": 47.0,
       "beta": null,
       "desc": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index®, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securitie",
       "hist": [
-        {
-          "d": "2026-06-30",
-          "c": 734.35
-        },
         {
           "d": "2026-07-01",
           "c": 723.15
@@ -14512,7 +14408,7 @@
         },
         {
           "d": "2026-12-31",
-          "c": 662.13
+          "c": 662.52
         }
       ],
       "ok": true
@@ -14529,8 +14425,8 @@
       "lo52": 107.18,
       "mktcapB": null,
       "pe": null,
-      "volume": 91704,
-      "avgVol": 118033,
+      "volume": 91699,
+      "avgVol": 117638,
       "dividend": null,
       "beta": null,
       "desc": "",
@@ -15075,7 +14971,7 @@
       "mktcapB": null,
       "pe": null,
       "volume": 105397,
-      "avgVol": 185386,
+      "avgVol": 183548,
       "dividend": 66.0,
       "beta": null,
       "desc": "",
